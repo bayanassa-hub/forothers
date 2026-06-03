@@ -1,0 +1,39 @@
+<resources>
+    <style name="Theme.ForOthers" parent="Theme.Material3.Light.NoActionBar">
+        <!-- الألوان الرئيسية -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryContainer</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <!-- خلفية التطبيق -->
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <!-- شريط الحالة بلون أخضر داكن -->
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- تعيين الخط العربي الافتراضي -->
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- ستايل خاص بـ Toolbar -->
+    <style name="AppToolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="titleTextColor">@color/colorWhite</item>
+        <item name="subtitleTextColor">@color/colorPrimaryContainer</item>
+    </style>
+
+    <!-- ستايل الزر الرئيسي -->
+    <style name="PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorWhite</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <!-- ستايل الزر المحدد (Outlined) -->
+    <style name="OutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+</resources>

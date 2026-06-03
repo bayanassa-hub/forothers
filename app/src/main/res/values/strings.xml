@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">تبرعات</string>
+    <string name="app_tagline">شارك ما تملك، أسعد من تحتاج</string>
+
+    <!-- ====== المصادقة ====== -->
+    <string name="login">تسجيل الدخول</string>
+    <string name="register">إنشاء حساب</string>
+    <string name="email_hint">البريد الإلكتروني</string>
+    <string name="password_hint">كلمة المرور</string>
+    <string name="full_name_hint">الاسم الكامل</string>
+    <string name="phone_hint">رقم الهاتف</string>
+    <string name="city_hint">المدينة</string>
+    <string name="switch_to_register">ليس لديك حساب؟ سجّل الآن</string>
+    <string name="switch_to_login">لديك حساب؟ سجّل دخولك</string>
+    <string name="enter_email">أدخل بريدك الإلكتروني</string>
+    <string name="enter_password">أدخل كلمة المرور</string>
+
+    <!-- ====== التنقل السفلي ====== -->
+    <string name="home">الرئيسية</string>
+    <string name="add_donation">تبرع جديد</string>
+    <string name="my_profile">حسابي</string>
+
+    <!-- ====== الصفحة الرئيسية ====== -->
+    <string name="all_donations">جميع التبرعات</string>
+    <string name="no_donations">لا توجد تبرعات حتى الآن\nكن أول من يتبرع!</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="retry">إعادة المحاولة</string>
+
+    <!-- ====== إضافة تبرع ====== -->
+    <string name="add_new_donation">إضافة تبرع جديد</string>
+    <string name="tap_to_add_image">اضغط لإضافة صورة التبرع</string>
+    <string name="take_photo">التقاط صورة</string>
+    <string name="choose_from_gallery">اختيار من المعرض</string>
+    <string name="donation_title_hint">عنوان التبرع</string>
+    <string name="donation_description_hint">وصف مفصّل للشيء المتبرع به</string>
+    <string name="donation_category_hint">الفئة</string>
+    <string name="donation_city_hint">مدينتك</string>
+    <string name="contact_phone_hint">رقم هاتف للتواصل</string>
+    <string name="publish_donation">نشر التبرع</string>
+
+    <!-- ====== الملف الشخصي ====== -->
+    <string name="my_donations">تبرعاتي</string>
+    <string name="no_my_donations">لم تضف أي تبرعات بعد</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="logout_confirm">هل تريد تسجيل الخروج؟</string>
+    <string name="yes">نعم</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- ====== تفاصيل التبرع ====== -->
+    <string name="donation_details">تفاصيل التبرع</string>
+    <string name="donor_info">معلومات المتبرع</string>
+    <string name="description_label">الوصف</string>
+    <string name="call_donor">اتصال بالمتبرع</string>
+    <string name="send_request">إرسال طلب للتواصل</string>
+    <string name="write_message">اكتب رسالتك للمتبرع…</string>
+    <string name="send">إرسال</string>
+    <string name="delete_donation">حذف التبرع</string>
+    <string name="delete_confirm">هل تريد حذف هذا التبرع نهائياً؟</string>
+    <string name="delete">حذف</string>
+
+    <!-- ====== رسائل النجاح والخطأ ====== -->
+    <string name="success_login">أهلاً بعودتك!</string>
+    <string name="success_register">تم إنشاء حسابك بنجاح</string>
+    <string name="success_donation">تم نشر تبرعك بنجاح 🎉</string>
+    <string name="success_deleted">تم حذف التبرع</string>
+    <string name="success_request">تم إرسال طلبك للمتبرع</string>
+    <string name="error_fill_all">يرجى ملء جميع الحقول</string>
+    <string name="error_select_image">يرجى اختيار صورة للتبرع</string>
+    <string name="error_network">تعذر الاتصال، تحقق من الإنترنت</string>
+
+    <!-- ====== الحالة ====== -->
+    <string name="status_available">متاح</string>
+    <string name="status_taken">مأخوذ</string>
+
+    <!-- ====== فئات التبرع ====== -->
+    <string-array name="donation_categories">
+        <item>ملابس</item>
+        <item>أثاث</item>
+        <item>أجهزة إلكترونية</item>
+        <item>كتب</item>
+        <item>ألعاب أطفال</item>
+        <item>أدوات منزلية</item>
+        <item>مواد غذائية</item>
+        <item>أخرى</item>
+    </string-array>
+</resources>

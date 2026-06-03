@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- خلفية منطقة الصورة قبل الاختيار -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="12dp" />
+    <solid android:color="#F1F8E9" />
+    <stroke
+        android:width="2dp"
+        android:color="#A5D6A7"
+        android:dashGap="6dp"
+        android:dashWidth="6dp" />
+</shape>

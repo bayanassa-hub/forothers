@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- الألوان الرئيسية - أخضر خيري -->
+    <color name="colorPrimary">#2E7D32</color>
+    <color name="colorPrimaryLight">#60AD5E</color>
+    <color name="colorPrimaryDark">#1B5E20</color>
+    <color name="colorPrimaryContainer">#C8E6C9</color>
+
+    <!-- اللون الثانوي - عنبري دافئ -->
+    <color name="colorSecondary">#FF8F00</color>
+    <color name="colorSecondaryLight">#FFC046</color>
+
+    <!-- ألوان الخلفية -->
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+
+    <!-- ألوان النصوص -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextHint">#BDBDBD</color>
+
+    <!-- ألوان حالة التبرع -->
+    <color name="colorAvailable">#2E7D32</color>
+    <color name="colorAvailableBg">#E8F5E9</color>
+    <color name="colorTaken">#C62828</color>
+    <color name="colorTakenBg">#FFEBEE</color>
+
+    <!-- ألوان متنوعة -->
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="colorCardBorder">#F0F0F0</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorBlack">#000000</color>
+    <color name="colorTransparent">#00000000</color>
+</resources>
